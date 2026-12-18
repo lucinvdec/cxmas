@@ -124,6 +124,4 @@
   pointer-events: none;
   position: relative;
   z-index: 99;
-  background: #888;
-  -webkit-mask: url(https://i.postimg.cc/HLx2Rk0W/image.png)center/cover;
 }
